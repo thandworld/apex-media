@@ -1,0 +1,37 @@
+{
+  "s01": {
+    "file": "photos/custom/jan27-lantern-photo.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s02": {
+    "file": "photos/custom/jan27-seoul_lantern_festival.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s03": {
+    "file": "photos/custom/jan27-seoul_light_gwanghwamun.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s04": {
+    "file": "photos/custom/jan27-gwanghwamun_market.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s05": {
+    "file": "photos/custom/jan27-seoul_plaza_ice_rink.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s06": {
+    "file": "photos/custom/jan27-hwacheon.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s07": {
+    "file": "photos/custom/jan27-epikhigh-poster.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 32211620,
+    "fixedId": true,
+    "photographer": "Theodore Nguyen",
+    "url": "https://www.pexels.com/photo/modern-architecture-in-seoul-s-international-airport-32211620/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 29673487,
+    "fixedId": true,
+    "photographer": "Paul Bill",
+    "url": "https://www.pexels.com/photo/woman-waiting-at-seoul-subway-station-29673487/"
+  },
+  "s04": {
+    "file": "photos/custom/arex-express-train.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 24740242,
+    "fixedId": true,
+    "photographer": "Elina Volkova",
+    "url": "https://www.pexels.com/photo/bus-and-motorbike-on-street-in-seoul-24740242/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 41169981,
+    "fixedId": true,
+    "photographer": "Nuhyil Ahammed",
+    "url": "https://www.pexels.com/photo/urban-scene-with-taxi-and-passengers-in-seoul-south-korea-41169981/"
+  }
+}

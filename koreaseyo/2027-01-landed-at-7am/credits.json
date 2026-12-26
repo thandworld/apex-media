@@ -1,0 +1,50 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 2122447,
+    "fixedId": true,
+    "photographer": "Ethan Brooke",
+    "url": "https://www.pexels.com/photo/photo-of-cityscape-during-golden-hour-2122447/"
+  },
+  "s02": {
+    "query": "",
+    "pick": 0,
+    "id": 14433259,
+    "fixedId": true,
+    "photographer": "Batitay Japheth",
+    "url": "https://www.pexels.com/photo/man-walking-through-airport-with-luggage-cart-14433259/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 18545421,
+    "fixedId": true,
+    "photographer": "Jessyka  Marques",
+    "url": "https://www.pexels.com/photo/black-wheeled-suitcase-standing-in-a-hotel-lobby-18545421/"
+  },
+  "s04": {
+    "query": "",
+    "pick": 0,
+    "id": 31892062,
+    "fixedId": true,
+    "photographer": "Theodore Nguyen",
+    "url": "https://www.pexels.com/photo/seoul-metro-station-with-commuters-walking-31892062/"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 6394559,
+    "fixedId": true,
+    "photographer": "Max Vakhtbovych",
+    "url": "https://www.pexels.com/photo/suitcase-in-stylish-corridor-near-mirror-6394559/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 31990868,
+    "fixedId": true,
+    "photographer": "Little forest 작은 숲",
+    "url": "https://www.pexels.com/photo/traditional-ceremony-at-gyeongbokgung-palace-31990868/"
+  }
+}
