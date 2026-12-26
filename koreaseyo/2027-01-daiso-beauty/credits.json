@@ -1,0 +1,40 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 39519779,
+    "fixedId": true,
+    "photographer": "Tugce Turan",
+    "url": "https://www.pexels.com/photo/vibrant-street-with-colorful-signs-in-seoul-39519779/"
+  },
+  "s02": {
+    "file": "photos/custom/2701-daiso-mamicare.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s03": {
+    "file": "photos/custom/2701-daiso-bonsep.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s04": {
+    "file": "photos/custom/2701-daiso-blancdoux.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s05": {
+    "file": "photos/custom/2701-daiso-vt.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s06": {
+    "file": "photos/custom/2701-daiso-ipkn.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s07": {
+    "file": "photos/custom/2701-daiso-modamoda.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  }
+}

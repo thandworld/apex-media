@@ -1,0 +1,34 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 4390582,
+    "fixedId": true,
+    "photographer": "Taryn Elliott",
+    "url": "https://www.pexels.com/photo/brown-and-white-concrete-building-4390582/"
+  },
+  "s02": {
+    "query": "",
+    "pick": 0,
+    "id": 19714662,
+    "fixedId": true,
+    "photographer": "Line Knipst",
+    "url": "https://www.pexels.com/photo/shelves-with-books-in-the-starfield-library-seoul-south-korea-19714662/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 38494914,
+    "fixedId": true,
+    "photographer": "Jueon Kim 김주언",
+    "url": "https://www.pexels.com/photo/modern-architecture-in-seoul-national-museum-38494914/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 16518165,
+    "fixedId": true,
+    "photographer": "Jakob Jin",
+    "url": "https://www.pexels.com/photo/view-of-the-lotte-world-magic-island-between-cherry-blossom-branches-in-seoul-south-korea-16518165/"
+  }
+}
