@@ -4,4 +4,6 @@ Save this for your trip budget.
 
 Sources: Seoul Metropolitan Government (subway fare, Climate Card), Korea Consumer Agency Price Information (Seoul food averages, 2026), AREX, Korea Heritage Service. Prices as of Dec 2026 and can change.
 
+Send this to who you're going with.
+
 #seoulonabudget #koreatraveltips #seoultravel #budgettravel #koreatrip

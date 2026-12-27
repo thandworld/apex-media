@@ -4,4 +4,6 @@ Save this for your snow day.
 
 Sources: KORAIL, Korea Tourism Organization, Elysian Gangchon, Daegwallyeong Sheep Farm. Times and prices can change, so check before you go.
 
+Send this to who you're going with.
+
 #koreawinter #koreatravel #gangwon #koreatraveltips #seoultrip

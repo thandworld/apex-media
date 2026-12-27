@@ -4,4 +4,6 @@ Save this before you pack.
 
 Source: Korea Meteorological Administration (1991–2020 normals).
 
+Send this to who you're going with.
+
 #seoulwinter #koreatraveltips #seoultravel #whattopack #koreatrip

@@ -4,4 +4,6 @@ Save this for your snack run.
 
 Prices vary by stall and area. In Seoul, 1 fish-shaped bread for ₩1,000 is now common (Harper's Bazaar Korea, Nov 2026).
 
+Send this to who you're going with.
+
 #koreanstreetfood #koreanfood #seoulwinter #seoulfood #koreatrip

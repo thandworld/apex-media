@@ -4,4 +4,6 @@ Save this for your date night.
 
 Sources: Songpa-gu (Seokchon Lake Luminarie, until Feb 28), Seoul Parks (Naksan Park, Seoullo 7017), VISITKOREA. The N Seoul Tower observatory is closed for renewal in early 2027, so check before you go.
 
+Send this to who you're going with.
+
 #seouldate #seoultravel #seoulnight #koreatraveltips #koreatrip

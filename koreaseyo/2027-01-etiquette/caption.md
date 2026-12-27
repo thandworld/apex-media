@@ -4,4 +4,6 @@ Save this before your first trip.
 
 Customs vary by person and place, and younger Koreans are more relaxed about some of them.
 
+Send this to who you're going with.
+
 #koreaetiquette #koreatraveltips #koreanculture #seoultravel #firsttimeinkorea

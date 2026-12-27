@@ -4,4 +4,6 @@ Save this and set them up before your flight.
 
 Sources: Kakao Mobility (k.ride), NAVER, KORAIL.
 
+Send this to who you're going with.
+
 #koreatraveltips #seoultravel #koreatrip #navermap #traveltips
