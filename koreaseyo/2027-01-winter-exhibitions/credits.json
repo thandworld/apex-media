@@ -1,0 +1,35 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 38494914,
+    "fixedId": true,
+    "photographer": "Jueon Kim 김주언",
+    "url": "https://www.pexels.com/photo/modern-architecture-in-seoul-national-museum-38494914/"
+  },
+  "s02": {
+    "file": "photos/custom/2701w3-herem.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s03": {
+    "file": "photos/custom/2701w3-marie.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s04": {
+    "file": "photos/custom/2701w3-kunsthaus.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s05": {
+    "file": "photos/custom/2701w3-suh.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s06": {
+    "file": "photos/custom/2701w3-paris.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  }
+}

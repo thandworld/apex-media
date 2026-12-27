@@ -1,0 +1,39 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 37821273,
+    "fixedId": true,
+    "photographer": "Rüveyda Akkaya",
+    "url": "https://www.pexels.com/photo/traditional-hanbok-at-korean-palace-corridor-37821273/"
+  },
+  "s02": {
+    "query": "",
+    "pick": 0,
+    "id": 19751379,
+    "fixedId": true,
+    "photographer": "Line Knipst",
+    "url": "https://www.pexels.com/photo/back-view-of-women-in-traditional-clothing-walking-near-a-building-19751379/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 20837274,
+    "fixedId": true,
+    "photographer": "Elina Volkova",
+    "url": "https://www.pexels.com/photo/deoksugung-palace-royal-guards-20837274/"
+  },
+  "s04": {
+    "query": "",
+    "pick": 0,
+    "id": 6896968,
+    "fixedId": true,
+    "photographer": "Jakob Jin",
+    "url": "https://www.pexels.com/photo/traditional-houses-on-a-small-town-6896968/"
+  },
+  "s05": {
+    "file": "photos/custom/jan27-seoul_lantern_festival.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  }
+}
