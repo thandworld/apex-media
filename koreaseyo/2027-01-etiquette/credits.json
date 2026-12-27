@@ -1,0 +1,50 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 36700007,
+    "fixedId": true,
+    "photographer": "Vishnu Murali",
+    "url": "https://www.pexels.com/photo/women-in-traditional-hanbok-at-gyeongbokgung-palace-36700007/"
+  },
+  "s02": {
+    "query": "",
+    "pick": 0,
+    "id": 5526927,
+    "fixedId": true,
+    "photographer": "Hershe Girl Go",
+    "url": "https://www.pexels.com/photo/food-on-a-table-5526927/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 29673487,
+    "fixedId": true,
+    "photographer": "Paul Bill",
+    "url": "https://www.pexels.com/photo/woman-waiting-at-seoul-subway-station-29673487/"
+  },
+  "s04": {
+    "query": "",
+    "pick": 0,
+    "id": 19969806,
+    "fixedId": true,
+    "photographer": "Hümeyra",
+    "url": "https://www.pexels.com/photo/restaurant-with-korean-cuisine-19969806/"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 37821291,
+    "fixedId": true,
+    "photographer": "Rüveyda Akkaya",
+    "url": "https://www.pexels.com/photo/traditional-korean-hanok-doorway-in-seoul-37821291/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 6511990,
+    "fixedId": true,
+    "photographer": "Ethan Michael",
+    "url": "https://www.pexels.com/photo/two-glass-bottles-of-so-nice-green-grape-soju-6511990/"
+  }
+}

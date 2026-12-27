@@ -1,0 +1,26 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 33015649,
+    "fixedId": true,
+    "photographer": "Vishnu Murali",
+    "url": "https://www.pexels.com/photo/vibrant-nightlife-in-myeongdong-seoul-south-korea-33015649/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 31955752,
+    "fixedId": true,
+    "photographer": "Theodore Nguyen",
+    "url": "https://www.pexels.com/photo/cityscape-view-of-seoul-s-historic-architecture-31955752/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 8799030,
+    "fixedId": true,
+    "photographer": "Francois Harris",
+    "url": "https://www.pexels.com/photo/the-ytn-seoul-tower-on-nasam-mountain-in-seoul-south-korea-8799030/"
+  }
+}

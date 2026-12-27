@@ -1,0 +1,44 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 33202873,
+    "fixedId": true,
+    "photographer": "Dursun Yartaşı",
+    "url": "https://www.pexels.com/photo/street-food-vendor-in-myeongdong-seoul-33202873/"
+  },
+  "s02": {
+    "query": "",
+    "pick": 0,
+    "id": 37319798,
+    "fixedId": true,
+    "photographer": "Artem Korolev",
+    "url": "https://www.pexels.com/photo/fresh-korean-taiyaki-with-nutella-and-cream-cheese-filling-37319798/"
+  },
+  "s03": {
+    "file": "photos/custom/2701w4-hotteok.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s04": {
+    "file": "photos/custom/2701w4-eomuk.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 38333451,
+    "fixedId": true,
+    "photographer": "Lê Quang Thành",
+    "url": "https://www.pexels.com/photo/street-food-stall-offering-traditional-korean-egg-bread-38333451/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 18742788,
+    "fixedId": true,
+    "photographer": "Rumeysa Nur Çelik",
+    "url": "https://www.pexels.com/photo/a-meal-on-a-table-18742788/"
+  }
+}
