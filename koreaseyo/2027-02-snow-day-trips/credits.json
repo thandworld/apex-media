@@ -1,0 +1,15 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 14170836,
+    "fixedId": true,
+    "photographer": "정규송 Nui MALAMA",
+    "url": "https://www.pexels.com/photo/high-gray-mountain-14170836/"
+  },
+  "s02": {
+    "file": "photos/custom/2702-vtrain-canyon.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  }
+}

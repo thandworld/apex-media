@@ -1,0 +1,42 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 24601777,
+    "fixedId": true,
+    "photographer": "Elina Volkova",
+    "url": "https://www.pexels.com/photo/men-in-front-of-a-restaurant-in-asia-24601777/"
+  },
+  "s02": {
+    "query": "",
+    "pick": 0,
+    "id": 20837319,
+    "fixedId": true,
+    "photographer": "Elina Volkova",
+    "url": "https://www.pexels.com/photo/crowd-on-a-street-in-seoul-20837319/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 41169981,
+    "fixedId": true,
+    "photographer": "Nuhyil Ahammed",
+    "url": "https://www.pexels.com/photo/urban-scene-with-taxi-and-passengers-in-seoul-south-korea-41169981/"
+  },
+  "s04": {
+    "query": "",
+    "pick": 0,
+    "id": 18023169,
+    "fixedId": true,
+    "photographer": "SOO CHUL PARK",
+    "url": "https://www.pexels.com/photo/boards-on-and-near-wall-18023169/"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 16922546,
+    "fixedId": true,
+    "photographer": "EL The Explorer",
+    "url": "https://www.pexels.com/photo/train-on-a-station-16922546/"
+  }
+}

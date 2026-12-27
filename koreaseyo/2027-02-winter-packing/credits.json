@@ -1,0 +1,50 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 15376847,
+    "fixedId": true,
+    "photographer": "Jakob Jin",
+    "url": "https://www.pexels.com/photo/person-with-umbrella-walking-towards-gyeonghuigung-palace-in-seoul-south-korea-15376847/"
+  },
+  "s03": {
+    "query": "",
+    "pick": 0,
+    "id": 20850083,
+    "fixedId": true,
+    "photographer": "Elina Volkova",
+    "url": "https://www.pexels.com/photo/women-in-jackets-walking-on-sidewalk-20850083/"
+  },
+  "s04": {
+    "query": "",
+    "pick": 0,
+    "id": 23499387,
+    "fixedId": true,
+    "photographer": "Elina Volkova",
+    "url": "https://www.pexels.com/photo/pedestrian-in-puffer-coat-in-city-23499387/"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 36045974,
+    "fixedId": true,
+    "photographer": "Paloma Lian",
+    "url": "https://www.pexels.com/photo/winter-street-scene-in-snow-covered-seoul-36045974/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 15675188,
+    "fixedId": true,
+    "photographer": "대장 문",
+    "url": "https://www.pexels.com/photo/trees-around-road-in-snow-15675188/"
+  },
+  "s07": {
+    "query": "",
+    "pick": 0,
+    "id": 17448981,
+    "fixedId": true,
+    "photographer": "Junsu Park",
+    "url": "https://www.pexels.com/photo/bridge-on-river-with-buildings-and-skyscraper-under-fog-behind-17448981/"
+  }
+}

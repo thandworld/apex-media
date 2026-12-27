@@ -1,0 +1,26 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 35396688,
+    "fixedId": true,
+    "photographer": "CK Seng",
+    "url": "https://www.pexels.com/photo/vibrant-night-scene-in-seoul-alleyway-35396688/"
+  },
+  "s04": {
+    "query": "",
+    "pick": 0,
+    "id": 20523089,
+    "fixedId": true,
+    "photographer": "Lauren Cuddy",
+    "url": "https://www.pexels.com/photo/view-of-shelves-with-rolled-towels-20523089/"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 7558431,
+    "fixedId": true,
+    "photographer": "Maria Ovchinnikova",
+    "url": "https://www.pexels.com/photo/brown-eggs-on-stainless-steel-basket-7558431/"
+  }
+}
