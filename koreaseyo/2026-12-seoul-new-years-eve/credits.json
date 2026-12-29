@@ -1,0 +1,31 @@
+{
+  "s01": {
+    "query": "",
+    "pick": 0,
+    "id": 29929431,
+    "fixedId": true,
+    "photographer": "EUNJOON PARK",
+    "url": "https://www.pexels.com/photo/spectacular-fireworks-display-in-seoul-sky-29929431/"
+  },
+  "s02": {
+    "file": "photos/custom/2612-bell-poster.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s05": {
+    "query": "",
+    "pick": 0,
+    "id": 31858177,
+    "fixedId": true,
+    "photographer": "Theodore Nguyen",
+    "url": "https://www.pexels.com/photo/night-view-of-dongdaemun-design-plaza-in-seoul-31858177/"
+  },
+  "s06": {
+    "query": "",
+    "pick": 0,
+    "id": 7095343,
+    "fixedId": true,
+    "photographer": "Gije Cho",
+    "url": "https://www.pexels.com/photo/scenic-view-of-city-buildings-during-golden-hour-7095343/"
+  }
+}
