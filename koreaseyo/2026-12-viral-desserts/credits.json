@@ -1,0 +1,22 @@
+{
+  "s01": {
+    "file": "photos/custom/2612-doredore-strawberry-mochi-up.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s02": {
+    "file": "photos/custom/2612-doredore-mochi-cake.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s03": {
+    "file": "photos/custom/2612-saddler-pavlova-roll.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  },
+  "s04": {
+    "file": "photos/custom/2612-kancho-hoppang.jpg",
+    "ai": false,
+    "photographer": "직접 제공"
+  }
+}
