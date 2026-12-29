@@ -1,9 +1,9 @@
-Korea Grand Sale 2027 ends Feb 13, and most tourists don't know it exists.
-Flights into Korea up to 97% off, hotels up to 34% off, 350,000 discount coupons, plus instant tax refunds when you shop.
+Visiting Korea before Feb 13? Don't pay full price.
+Korea Grand Sale 2027 is on now: flights into Korea up to 97% off, Olive Young 5% off at every store in Korea (last year it was only Seoul and Busan), Inspire Resort rooms up to 34% off, and the tax taken off right at the counter.
 Save this before Feb 13.
 
-Sources: Korea Tourism Organization, Ministry of Culture, Sports and Tourism (Dec 2026), Ministry of Economy and Finance (tax refund limits). Discounts vary by partner and route, so check each deal's terms on koreagrandsale.co.kr.
+Sources: Korea Tourism Organization, Ministry of Culture, Sports and Tourism (Dec 2026), Ministry of Economy and Finance (tax refund limits), Financial News, E-Today. Olive Young: 5% off purchases of ₩100,000+, up to ₩20,000, 35,000 coupons. Discounts vary by partner and route, so check each deal's terms on koreagrandsale.co.kr.
 
 Send this to who you're going with.
 
-#koreagrandsale #koreatraveltips #seoulshopping #koreatrip #myeongdong
+#koreagrandsale #oliveyoung #koreatraveltips #seoulshopping #koreatrip
